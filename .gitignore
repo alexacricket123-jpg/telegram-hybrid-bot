@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Database files
+*.db
+
+# Telethon session files
+*.session
+
+
